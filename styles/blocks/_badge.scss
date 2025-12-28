@@ -1,0 +1,22 @@
+@use '../helpers' as *;
+
+.badge{
+  display: inline-flex;
+  padding: fluid(4,2) fluid(14, 10);
+  color: var(--color-light);
+  font-size: rem(16);
+  background:
+          linear-gradient(var(--color-dark-10), var(--color-dark-10)) padding-box,
+          var(--gradient) border-box;
+  border: rem(1) solid transparent;
+  border-radius: rem(6);
+
+  @include laptop{
+    font-size: rem(14);
+  }
+  @include mobile{
+    border-radius: rem(4);
+  }
+
+
+}
